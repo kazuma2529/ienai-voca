@@ -1,0 +1,737 @@
+{
+  "catalogVersion": 1,
+  "publishedAt": "2026-07-16T00:00:00.000Z",
+  "minAppVersion": null,
+  "genres": [
+    {
+      "id": "genre-stars",
+      "slug": "stars",
+      "nameJa": "星座",
+      "descriptionJa": "星や星座の名前を学ぶ",
+      "imageUri": null,
+      "imageEmoji": "🌌",
+      "recommendationOrder": 1
+    },
+    {
+      "id": "genre-buildings",
+      "slug": "buildings",
+      "nameJa": "建物",
+      "descriptionJa": "家や施設など建物の単語",
+      "imageUri": null,
+      "imageEmoji": "🏢",
+      "recommendationOrder": 2
+    },
+    {
+      "id": "genre-organs",
+      "slug": "organs",
+      "nameJa": "臓器",
+      "descriptionJa": "体のしくみを表す単語",
+      "imageUri": null,
+      "imageEmoji": "🫀",
+      "recommendationOrder": 3
+    },
+    {
+      "id": "genre-insects",
+      "slug": "insects",
+      "nameJa": "虫",
+      "descriptionJa": "身近な虫の名前を学ぶ",
+      "imageUri": null,
+      "imageEmoji": "🪲",
+      "recommendationOrder": 4
+    },
+    {
+      "id": "genre-weather",
+      "slug": "weather",
+      "nameJa": "天気",
+      "descriptionJa": "天候・気象の英単語",
+      "imageUri": null,
+      "imageEmoji": "🌤️",
+      "recommendationOrder": 5
+    },
+    {
+      "id": "genre-emotions",
+      "slug": "emotions",
+      "nameJa": "感情",
+      "descriptionJa": "気持ちや感情を表す単語",
+      "imageUri": null,
+      "imageEmoji": "😊",
+      "recommendationOrder": 6
+    },
+    {
+      "id": "genre-medical",
+      "slug": "medical",
+      "nameJa": "病院・診療科",
+      "descriptionJa": "医療や診療科の英単語",
+      "imageUri": null,
+      "imageEmoji": "🏥",
+      "recommendationOrder": 7
+    },
+    {
+      "id": "genre-cooking",
+      "slug": "cooking",
+      "nameJa": "料理",
+      "descriptionJa": "食べ物や料理の英単語",
+      "imageUri": null,
+      "imageEmoji": "🍝",
+      "recommendationOrder": 8
+    },
+    {
+      "id": "genre-tools",
+      "slug": "tools",
+      "nameJa": "道具",
+      "descriptionJa": "日用品・道具の英単語",
+      "imageUri": null,
+      "imageEmoji": "🔧",
+      "recommendationOrder": 9
+    },
+    {
+      "id": "genre-vehicles",
+      "slug": "vehicles",
+      "nameJa": "乗り物",
+      "descriptionJa": "乗り物・交通の英単語",
+      "imageUri": null,
+      "imageEmoji": "🚙",
+      "recommendationOrder": 10
+    },
+    {
+      "id": "genre-plants",
+      "slug": "plants",
+      "nameJa": "植物・花",
+      "descriptionJa": "植物や花の英単語",
+      "imageUri": null,
+      "imageEmoji": "🌳",
+      "recommendationOrder": 11
+    },
+    {
+      "id": "genre-appliances",
+      "slug": "appliances",
+      "nameJa": "家電・機器",
+      "descriptionJa": "家電や機器の英単語",
+      "imageUri": null,
+      "imageEmoji": "💻",
+      "recommendationOrder": 12
+    }
+  ],
+  "words": [
+    {
+      "id": "word-orion",
+      "english": "Orion",
+      "japanese": "オリオン座",
+      "audioUri": null,
+      "primaryGenreId": "genre-stars"
+    },
+    {
+      "id": "word-andromeda",
+      "english": "Andromeda",
+      "japanese": "アンドロメダ座",
+      "audioUri": null,
+      "primaryGenreId": "genre-stars"
+    },
+    {
+      "id": "word-scorpio",
+      "english": "Scorpius",
+      "japanese": "さそり座",
+      "audioUri": null,
+      "primaryGenreId": "genre-stars"
+    },
+    {
+      "id": "word-apartment",
+      "english": "apartment building",
+      "japanese": "集合住宅",
+      "audioUri": null,
+      "primaryGenreId": "genre-buildings"
+    },
+    {
+      "id": "word-warehouse",
+      "english": "warehouse",
+      "japanese": "倉庫",
+      "audioUri": null,
+      "primaryGenreId": "genre-buildings"
+    },
+    {
+      "id": "word-liver",
+      "english": "liver",
+      "japanese": "肝臓",
+      "audioUri": null,
+      "primaryGenreId": "genre-organs"
+    },
+    {
+      "id": "word-kidney",
+      "english": "kidney",
+      "japanese": "腎臓",
+      "audioUri": null,
+      "primaryGenreId": "genre-organs"
+    },
+    {
+      "id": "word-beetle",
+      "english": "beetle",
+      "japanese": "甲虫",
+      "audioUri": null,
+      "primaryGenreId": "genre-insects"
+    },
+    {
+      "id": "word-dragonfly",
+      "english": "dragonfly",
+      "japanese": "トンボ",
+      "audioUri": null,
+      "primaryGenreId": "genre-insects"
+    },
+    {
+      "id": "word-drizzle",
+      "english": "drizzle",
+      "japanese": "霧雨",
+      "audioUri": null,
+      "primaryGenreId": "genre-weather"
+    },
+    {
+      "id": "word-humidity",
+      "english": "humidity",
+      "japanese": "湿度",
+      "audioUri": null,
+      "primaryGenreId": "genre-weather"
+    },
+    {
+      "id": "word-relief",
+      "english": "relief",
+      "japanese": "安堵",
+      "audioUri": null,
+      "primaryGenreId": "genre-emotions"
+    },
+    {
+      "id": "word-frustration",
+      "english": "frustration",
+      "japanese": "いらだち",
+      "audioUri": null,
+      "primaryGenreId": "genre-emotions"
+    },
+    {
+      "id": "word-reception",
+      "english": "reception desk",
+      "japanese": "受付",
+      "audioUri": null,
+      "primaryGenreId": "genre-medical"
+    },
+    {
+      "id": "word-maternity",
+      "english": "maternity clinic",
+      "japanese": "産婦人科クリニック",
+      "audioUri": null,
+      "primaryGenreId": "genre-medical"
+    },
+    {
+      "id": "word-dermatology",
+      "english": "dermatology clinic",
+      "japanese": "皮膚科クリニック",
+      "audioUri": null,
+      "primaryGenreId": "genre-medical"
+    },
+    {
+      "id": "word-pharmacy",
+      "english": "pharmacy",
+      "japanese": "薬局",
+      "audioUri": null,
+      "primaryGenreId": "genre-medical"
+    },
+    {
+      "id": "word-pediatrics",
+      "english": "pediatrics",
+      "japanese": "小児科",
+      "audioUri": null,
+      "primaryGenreId": "genre-medical"
+    },
+    {
+      "id": "word-radiology",
+      "english": "radiology",
+      "japanese": "放射線科",
+      "audioUri": null,
+      "primaryGenreId": "genre-medical"
+    },
+    {
+      "id": "word-waiting-room",
+      "english": "waiting room",
+      "japanese": "待合室",
+      "audioUri": null,
+      "primaryGenreId": "genre-medical"
+    },
+    {
+      "id": "word-outpatient",
+      "english": "outpatient department",
+      "japanese": "外来",
+      "audioUri": null,
+      "primaryGenreId": "genre-medical"
+    },
+    {
+      "id": "word-emergency",
+      "english": "emergency room",
+      "japanese": "救急外来",
+      "audioUri": null,
+      "primaryGenreId": "genre-medical"
+    },
+    {
+      "id": "word-risotto",
+      "english": "risotto",
+      "japanese": "リゾット",
+      "audioUri": null,
+      "primaryGenreId": "genre-cooking"
+    },
+    {
+      "id": "word-bouillabaisse",
+      "english": "bouillabaisse",
+      "japanese": "ブイヤベース",
+      "audioUri": null,
+      "primaryGenreId": "genre-cooking"
+    },
+    {
+      "id": "word-wrench",
+      "english": "adjustable wrench",
+      "japanese": "モンキーレンチ",
+      "audioUri": null,
+      "primaryGenreId": "genre-tools"
+    },
+    {
+      "id": "word-sedan",
+      "english": "sedan",
+      "japanese": "セダン",
+      "audioUri": null,
+      "primaryGenreId": "genre-vehicles"
+    },
+    {
+      "id": "word-tulip",
+      "english": "tulip",
+      "japanese": "チューリップ",
+      "audioUri": null,
+      "primaryGenreId": "genre-plants"
+    },
+    {
+      "id": "word-humidifier",
+      "english": "humidifier",
+      "japanese": "加湿器",
+      "audioUri": null,
+      "primaryGenreId": "genre-appliances"
+    }
+  ],
+  "genreWords": [
+    {
+      "genreId": "genre-stars",
+      "wordId": "word-orion",
+      "sortOrder": 1
+    },
+    {
+      "genreId": "genre-stars",
+      "wordId": "word-andromeda",
+      "sortOrder": 2
+    },
+    {
+      "genreId": "genre-stars",
+      "wordId": "word-scorpio",
+      "sortOrder": 3
+    },
+    {
+      "genreId": "genre-buildings",
+      "wordId": "word-apartment",
+      "sortOrder": 1
+    },
+    {
+      "genreId": "genre-buildings",
+      "wordId": "word-warehouse",
+      "sortOrder": 2
+    },
+    {
+      "genreId": "genre-organs",
+      "wordId": "word-liver",
+      "sortOrder": 1
+    },
+    {
+      "genreId": "genre-organs",
+      "wordId": "word-kidney",
+      "sortOrder": 2
+    },
+    {
+      "genreId": "genre-insects",
+      "wordId": "word-beetle",
+      "sortOrder": 1
+    },
+    {
+      "genreId": "genre-insects",
+      "wordId": "word-dragonfly",
+      "sortOrder": 2
+    },
+    {
+      "genreId": "genre-weather",
+      "wordId": "word-drizzle",
+      "sortOrder": 1
+    },
+    {
+      "genreId": "genre-weather",
+      "wordId": "word-humidity",
+      "sortOrder": 2
+    },
+    {
+      "genreId": "genre-emotions",
+      "wordId": "word-relief",
+      "sortOrder": 1
+    },
+    {
+      "genreId": "genre-emotions",
+      "wordId": "word-frustration",
+      "sortOrder": 2
+    },
+    {
+      "genreId": "genre-medical",
+      "wordId": "word-reception",
+      "sortOrder": 1
+    },
+    {
+      "genreId": "genre-medical",
+      "wordId": "word-maternity",
+      "sortOrder": 2
+    },
+    {
+      "genreId": "genre-medical",
+      "wordId": "word-dermatology",
+      "sortOrder": 3
+    },
+    {
+      "genreId": "genre-medical",
+      "wordId": "word-pharmacy",
+      "sortOrder": 4
+    },
+    {
+      "genreId": "genre-medical",
+      "wordId": "word-pediatrics",
+      "sortOrder": 5
+    },
+    {
+      "genreId": "genre-medical",
+      "wordId": "word-radiology",
+      "sortOrder": 6
+    },
+    {
+      "genreId": "genre-medical",
+      "wordId": "word-waiting-room",
+      "sortOrder": 7
+    },
+    {
+      "genreId": "genre-medical",
+      "wordId": "word-outpatient",
+      "sortOrder": 8
+    },
+    {
+      "genreId": "genre-medical",
+      "wordId": "word-emergency",
+      "sortOrder": 9
+    },
+    {
+      "genreId": "genre-cooking",
+      "wordId": "word-risotto",
+      "sortOrder": 1
+    },
+    {
+      "genreId": "genre-cooking",
+      "wordId": "word-bouillabaisse",
+      "sortOrder": 2
+    },
+    {
+      "genreId": "genre-tools",
+      "wordId": "word-wrench",
+      "sortOrder": 1
+    },
+    {
+      "genreId": "genre-vehicles",
+      "wordId": "word-sedan",
+      "sortOrder": 1
+    },
+    {
+      "genreId": "genre-plants",
+      "wordId": "word-tulip",
+      "sortOrder": 1
+    },
+    {
+      "genreId": "genre-appliances",
+      "wordId": "word-humidifier",
+      "sortOrder": 1
+    }
+  ],
+  "assets": [
+    {
+      "kind": "genre-image",
+      "ownerId": "genre-stars",
+      "bucket": "genre-images",
+      "path": "fixtures/v1/genre-default.png",
+      "sha256": "37c7752e0ee35ca64d719a8ca24db02170f563b4b36cb643a2f09fbab42b684a"
+    },
+    {
+      "kind": "genre-image",
+      "ownerId": "genre-buildings",
+      "bucket": "genre-images",
+      "path": "fixtures/v1/genre-default.png",
+      "sha256": "37c7752e0ee35ca64d719a8ca24db02170f563b4b36cb643a2f09fbab42b684a"
+    },
+    {
+      "kind": "genre-image",
+      "ownerId": "genre-organs",
+      "bucket": "genre-images",
+      "path": "fixtures/v1/genre-default.png",
+      "sha256": "37c7752e0ee35ca64d719a8ca24db02170f563b4b36cb643a2f09fbab42b684a"
+    },
+    {
+      "kind": "genre-image",
+      "ownerId": "genre-insects",
+      "bucket": "genre-images",
+      "path": "fixtures/v1/genre-default.png",
+      "sha256": "37c7752e0ee35ca64d719a8ca24db02170f563b4b36cb643a2f09fbab42b684a"
+    },
+    {
+      "kind": "genre-image",
+      "ownerId": "genre-weather",
+      "bucket": "genre-images",
+      "path": "fixtures/v1/genre-default.png",
+      "sha256": "37c7752e0ee35ca64d719a8ca24db02170f563b4b36cb643a2f09fbab42b684a"
+    },
+    {
+      "kind": "genre-image",
+      "ownerId": "genre-emotions",
+      "bucket": "genre-images",
+      "path": "fixtures/v1/genre-default.png",
+      "sha256": "37c7752e0ee35ca64d719a8ca24db02170f563b4b36cb643a2f09fbab42b684a"
+    },
+    {
+      "kind": "genre-image",
+      "ownerId": "genre-medical",
+      "bucket": "genre-images",
+      "path": "fixtures/v1/genre-default.png",
+      "sha256": "37c7752e0ee35ca64d719a8ca24db02170f563b4b36cb643a2f09fbab42b684a"
+    },
+    {
+      "kind": "genre-image",
+      "ownerId": "genre-cooking",
+      "bucket": "genre-images",
+      "path": "fixtures/v1/genre-default.png",
+      "sha256": "37c7752e0ee35ca64d719a8ca24db02170f563b4b36cb643a2f09fbab42b684a"
+    },
+    {
+      "kind": "genre-image",
+      "ownerId": "genre-tools",
+      "bucket": "genre-images",
+      "path": "fixtures/v1/genre-default.png",
+      "sha256": "37c7752e0ee35ca64d719a8ca24db02170f563b4b36cb643a2f09fbab42b684a"
+    },
+    {
+      "kind": "genre-image",
+      "ownerId": "genre-vehicles",
+      "bucket": "genre-images",
+      "path": "fixtures/v1/genre-default.png",
+      "sha256": "37c7752e0ee35ca64d719a8ca24db02170f563b4b36cb643a2f09fbab42b684a"
+    },
+    {
+      "kind": "genre-image",
+      "ownerId": "genre-plants",
+      "bucket": "genre-images",
+      "path": "fixtures/v1/genre-default.png",
+      "sha256": "37c7752e0ee35ca64d719a8ca24db02170f563b4b36cb643a2f09fbab42b684a"
+    },
+    {
+      "kind": "genre-image",
+      "ownerId": "genre-appliances",
+      "bucket": "genre-images",
+      "path": "fixtures/v1/genre-default.png",
+      "sha256": "37c7752e0ee35ca64d719a8ca24db02170f563b4b36cb643a2f09fbab42b684a"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-orion",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-andromeda",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-scorpio",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-apartment",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-warehouse",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-liver",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-kidney",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-beetle",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-dragonfly",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-drizzle",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-humidity",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-relief",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-frustration",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-reception",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-maternity",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-dermatology",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-pharmacy",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-pediatrics",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-radiology",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-waiting-room",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-outpatient",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-emergency",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-risotto",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-bouillabaisse",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-wrench",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-sedan",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-tulip",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    },
+    {
+      "kind": "word-audio",
+      "ownerId": "word-humidifier",
+      "bucket": "word-audio",
+      "path": "fixtures/v1/word-confirmation.m4a",
+      "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+appId: com.example.ienaivoca.dev
+name: iOS offline learning smoke
+---
+- launchApp:
+    clearState: true
+- assertVisible: "ジャンルを選んで学ぶ"
+- tapOn: "病院・診療科.*"
+- assertVisible: "reception desk"
+- tapOn:
+    text: "reception desk.*状態を変更"
+    optional: true
+- tapOn: "復習"
+- assertVisible: "復習"
+- tapOn: "記録"
+- assertVisible: "達成ジャンル数"
+- tapOn: "達成ジャンルを登録"
+- assertVisible: "登録を完了"
+- tapOn: "星座.*"
+- tapOn: "登録を完了"
+- assertVisible: "1 / 12"

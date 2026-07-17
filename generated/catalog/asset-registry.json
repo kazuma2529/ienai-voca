@@ -1,0 +1,282 @@
+[
+  {
+    "kind": "genre-image",
+    "ownerId": "genre-stars",
+    "bucket": "genre-images",
+    "path": "fixtures/v1/genre-default.png",
+    "sha256": "37c7752e0ee35ca64d719a8ca24db02170f563b4b36cb643a2f09fbab42b684a"
+  },
+  {
+    "kind": "genre-image",
+    "ownerId": "genre-buildings",
+    "bucket": "genre-images",
+    "path": "fixtures/v1/genre-default.png",
+    "sha256": "37c7752e0ee35ca64d719a8ca24db02170f563b4b36cb643a2f09fbab42b684a"
+  },
+  {
+    "kind": "genre-image",
+    "ownerId": "genre-organs",
+    "bucket": "genre-images",
+    "path": "fixtures/v1/genre-default.png",
+    "sha256": "37c7752e0ee35ca64d719a8ca24db02170f563b4b36cb643a2f09fbab42b684a"
+  },
+  {
+    "kind": "genre-image",
+    "ownerId": "genre-insects",
+    "bucket": "genre-images",
+    "path": "fixtures/v1/genre-default.png",
+    "sha256": "37c7752e0ee35ca64d719a8ca24db02170f563b4b36cb643a2f09fbab42b684a"
+  },
+  {
+    "kind": "genre-image",
+    "ownerId": "genre-weather",
+    "bucket": "genre-images",
+    "path": "fixtures/v1/genre-default.png",
+    "sha256": "37c7752e0ee35ca64d719a8ca24db02170f563b4b36cb643a2f09fbab42b684a"
+  },
+  {
+    "kind": "genre-image",
+    "ownerId": "genre-emotions",
+    "bucket": "genre-images",
+    "path": "fixtures/v1/genre-default.png",
+    "sha256": "37c7752e0ee35ca64d719a8ca24db02170f563b4b36cb643a2f09fbab42b684a"
+  },
+  {
+    "kind": "genre-image",
+    "ownerId": "genre-medical",
+    "bucket": "genre-images",
+    "path": "fixtures/v1/genre-default.png",
+    "sha256": "37c7752e0ee35ca64d719a8ca24db02170f563b4b36cb643a2f09fbab42b684a"
+  },
+  {
+    "kind": "genre-image",
+    "ownerId": "genre-cooking",
+    "bucket": "genre-images",
+    "path": "fixtures/v1/genre-default.png",
+    "sha256": "37c7752e0ee35ca64d719a8ca24db02170f563b4b36cb643a2f09fbab42b684a"
+  },
+  {
+    "kind": "genre-image",
+    "ownerId": "genre-tools",
+    "bucket": "genre-images",
+    "path": "fixtures/v1/genre-default.png",
+    "sha256": "37c7752e0ee35ca64d719a8ca24db02170f563b4b36cb643a2f09fbab42b684a"
+  },
+  {
+    "kind": "genre-image",
+    "ownerId": "genre-vehicles",
+    "bucket": "genre-images",
+    "path": "fixtures/v1/genre-default.png",
+    "sha256": "37c7752e0ee35ca64d719a8ca24db02170f563b4b36cb643a2f09fbab42b684a"
+  },
+  {
+    "kind": "genre-image",
+    "ownerId": "genre-plants",
+    "bucket": "genre-images",
+    "path": "fixtures/v1/genre-default.png",
+    "sha256": "37c7752e0ee35ca64d719a8ca24db02170f563b4b36cb643a2f09fbab42b684a"
+  },
+  {
+    "kind": "genre-image",
+    "ownerId": "genre-appliances",
+    "bucket": "genre-images",
+    "path": "fixtures/v1/genre-default.png",
+    "sha256": "37c7752e0ee35ca64d719a8ca24db02170f563b4b36cb643a2f09fbab42b684a"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-orion",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-andromeda",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-scorpio",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-apartment",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-warehouse",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-liver",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-kidney",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-beetle",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-dragonfly",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-drizzle",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-humidity",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-relief",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-frustration",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-reception",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-maternity",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-dermatology",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-pharmacy",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-pediatrics",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-radiology",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-waiting-room",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-outpatient",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-emergency",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-risotto",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-bouillabaisse",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-wrench",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-sedan",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-tulip",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  },
+  {
+    "kind": "word-audio",
+    "ownerId": "word-humidifier",
+    "bucket": "word-audio",
+    "path": "fixtures/v1/word-confirmation.m4a",
+    "sha256": "51c754bff2b4317305e489c8383861d93c8623e7ed775aaa9f8b06f931387673"
+  }
+]
